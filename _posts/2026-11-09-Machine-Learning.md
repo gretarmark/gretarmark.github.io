@@ -5,7 +5,7 @@ date: 2026-11-09
 categories: [Machine Learning]
 tags: [machine-learning, neural-networks]
 description: "Learning notes on machine learning and neural networks."
-published: true
+published: false
 ---
 
 <style>
